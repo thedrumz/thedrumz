@@ -1,16 +1,18 @@
-## Hi there 👋
+# Max Gómez
 
-<!--
-**thedrumz/thedrumz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Software Engineer & Tech Lead · Spain**
 
-Here are some ideas to get you started:
+I have 8+ years of professional experience in software engineering, specializing in backend development, TypeScript, Node.js, and software architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving complex engineering problems, designing maintainable systems, and understanding the trade-offs behind technical decisions.
+
+Most of my professional work lives in private repositories. My public projects showcase some of my approaches to software design, testing, and problem-solving.
+
+## Selected projects
+
+- **[Event Aggregation Service](https://github.com/thedrumz/event-aggregation-service)** — Exploring resilient data ingestion, external service failures, and efficient event search with PostgreSQL.
+- **[Ride Pooling Service](https://github.com/thedrumz/ride-pooling-service)** — Exploring resource allocation, capacity indexing, queue management, and algorithmic trade-offs.
+
+## Engineering interests
+
+Software architecture · Backend systems · Developer experience · Data structures · Testing strategies
